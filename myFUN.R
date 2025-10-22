@@ -2,6 +2,34 @@ library('quantmod')
 library('dplyr')
 
 #OneDrive path 
+getXTSInds <-function(lxts1)
+{
+  lxts <- as.xts(lxts1)
+  lrows <- nrow(lxts)
+  tosample <- 20
+  if(lrows < tosample) tosample <- lrows
+
+  sma20 <- EMA(Cl(lxts), n = tosample)
+  stoch20 <- stoch(HLC(lxts), nFastK = tosample, nFastD = 3, nSlowD = 3)
+  rsi14 <- RSI(Cl(lxts), n = 14)        # corrected parameter name
+  atr <- ATR(HLC(lxts))                 # default n = 14
+
+  pd <- tryCatch(periodicity(lxts)$scale, error = function(e) NA)
+  if(!is.na(pd) && tolower(pd) == "daily"){
+    adx_all <- ADX(HLC(lxts), n = 14)   # uses quantmod/TTR ADX
+    # ADX column is named "ADX"
+    adx14 <- adx_all[ , "ADX"]
+    cci14 <- CCI(HLC(lxts), n = 14)    # uses quantmod/TTR CCI
+  } else {
+    adx14 <- xts(rep(NA_real_, lrows), order.by = index(lxts))
+    cci14 <- xts(rep(NA_real_, lrows), order.by = index(lxts))
+  }
+
+  dfIndCols <- as.data.frame(cbind(sma20, stoch20, atr, rsi14, adx14, cci14))
+  return(dfIndCols) 
+  
+  
+}
 
 
 getOHLC <- function(df) {

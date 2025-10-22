@@ -1,0 +1,19 @@
+
+
+#!/bin/bash
+
+# Create log directory if it doesn't exist
+mkdir -p logs
+
+# Get current date for log file
+DATE=$(date +%Y%m%d)
+
+# Run the first R script and log output
+echo "Running nov25dailydownload.R..."
+#Rscript nov25dailydownload.R > logs/output1_${DATE}.log 2>&1
+
+ Run the second R script and log output
+echo "Running nov25dailydownload-noinds.Rs..."
+Rscript nov25dailydownload-noinds.R > logs/output2_${DATE}.log 2>&1
+
+echo "Completed. Check logs directory for output files."

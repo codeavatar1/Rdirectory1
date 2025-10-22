@@ -1,0 +1,721 @@
+Loading required package: xts
+Loading required package: zoo
+
+Attaching package: ‘zoo’
+
+The following objects are masked from ‘package:base’:
+
+    as.Date, as.Date.numeric
+
+Loading required package: TTR
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+
+######################### Warning from 'xts' package ##########################
+#                                                                             #
+# The dplyr lag() function breaks how base R's lag() function is supposed to  #
+# work, which breaks lag(my_xts). Calls to lag(my_xts) that you type or       #
+# source() into this session won't work correctly.                            #
+#                                                                             #
+# Use stats::lag() to make sure you're not using dplyr::lag(), or you can add #
+# conflictRules('dplyr', exclude = 'lag') to your .Rprofile to stop           #
+# dplyr from breaking base R's lag() function.                                #
+#                                                                             #
+# Code in packages is not affected. It's protected by R's namespace mechanism #
+# Set `options(xts.warn_dplyr_breaks_lag = FALSE)` to suppress this warning.  #
+#                                                                             #
+###############################################################################
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:xts’:
+
+    first, last
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+<environment: R_GlobalEnv>
+[1] "/home/seshu/myprojects/directory1/datanoinds/symbol1.txt"
+character(0)
+[1] 116
+[1] "ABNB"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 129.23 129.50 119.76 116.32 121.42 128.56
+[1] "AFRM"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 93.20 79.35 70.66 67.49 73.08 74.49
+[1] "AI"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 18.968 20.220 14.800 17.070 17.340 18.230
+[1] "AMC"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 3.08 3.18 2.67 2.71 2.90 2.89
+[1] "ANET"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 156.32 162.68 131.00 136.79 145.71 145.94
+[1] "APP"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 745.61 727.49 452.25 545.00 718.54 552.64
+[1] "ARKK"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 86.980 92.650 72.430 83.861 86.300 88.650
+[1] "ARM"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 158.89 180.34 130.26 142.36 141.49 169.38
+[1] "ASAN"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 15.710 15.480 13.105 13.125 13.360 14.730
+[1] "ASML"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1]  977.48 1059.00  716.20  935.41  968.09 1025.02
+[1] "AVAV"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 317.11 417.86 220.88 318.00 314.89 377.18
+[1] "AVGO"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 374.23 363.24 287.17 324.05 329.91 342.66
+[1] "BITO"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 20.330 20.906 18.640 17.220 19.680 18.430
+[1] "BLK"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 1183.50 1219.94 1088.57 1129.47 1165.87 1130.00
+[1] "BLNK"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 1.820 2.650 1.010 1.621 1.640 1.770
+[1] "BYND"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 2.99 3.86 1.23 0.50 1.89 3.62
+[1] "CHWY"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 43.50 40.50 34.43 36.48 40.45 36.98
+[1] "COIN"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 351.89 402.16 292.56 317.77 337.49 338.62
+[1] "CRCL"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 147.70 159.47 108.02 123.09 132.58 129.85
+[1] "CRWV"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 142.67 153.20  84.40 119.31 136.85 125.06
+[1] "CVNA"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 396.96 401.00 349.07 323.45 377.24 355.87
+[1] "CVS"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 77.34 83.52 69.60 75.25 75.39 83.04
+[1] "CYBR"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 493.850 514.285 442.960 477.790 483.150 506.080
+[1] "DASH"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 275.510 285.500 238.200 257.714 271.990 261.970
+[1] "DDOG"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 145.87 166.89 129.06 143.83 142.40 156.25
+[1] "DELL"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 141.77 166.10 117.70 140.40 141.77 149.43
+[1] "DKNG"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 48.78 38.06 37.13 32.41 37.40 33.62
+[1] "DLTR"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 112.13 100.53  91.71  84.71  94.37  98.95
+[1] "DPZ"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 469.00 435.94 420.23 398.81 431.71 419.88
+[1] "DUOL"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 336.22 353.00 256.63 293.03 321.84 317.61
+[1] "EA"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 203.75 202.31 164.50 199.80 201.70 200.55
+[1] "ENPH"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 41.28 39.55 35.06 33.57 35.39 37.09
+[1] "F"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 12.32 12.80 11.31 11.34 11.96 12.56
+[1] "FRSH"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 13.485 11.900 11.710 10.760 11.770 11.510
+[1] "FTNT"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 86.21 87.24 75.00 81.10 84.08 84.78
+[1] "GE"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 307.25 316.53 268.01 291.49 300.82 306.63
+[1] "GEV"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 653.500 664.693 565.430 581.760 614.900 585.330
+[1] "GTLB"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 51.30 50.68 42.17 42.61 45.08 49.51
+[1] "HOOD"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 143.62 153.86  95.66 125.60 143.18 131.84
+[1] "HUBS"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 525.510 503.000 453.030 423.105 467.800 478.010
+[1] "ILMN"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 104.22 103.00  90.62  88.00  94.97  98.96
+[1] "IOT"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 42.872 40.590 34.690 35.840 37.250 39.150
+[1] "KMX"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 62.34 47.44 42.75 42.34 44.87 44.70
+[1] "LAZR"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 2.550 2.580 1.580 1.800 1.910 1.815
+[1] "LCID"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 24.53 25.23 15.25 19.60 23.79 19.69
+[1] "LIT"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 57.32 60.10 46.27 53.88 56.85 57.25
+[1] "LITE"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 173.385 178.493 125.000 147.810 162.710 162.950
+[1] "LLY"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 776.96 864.35 712.05 763.30 763.00 799.57
+[1] "LMND"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 62.000 58.440 48.128 47.185 53.530 49.790
+[1] "LOW"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 274.98 251.26 249.63 231.61 251.31 245.27
+[1] "LULU"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 206.64 183.05 159.25 161.80 177.93 181.39
+[1] "LYFT"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 23.500 22.705 15.565 18.855 22.010 20.640
+[1] "LYV"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 175.25 161.97 159.95 149.02 163.40 157.24
+[1] "MCD"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 319.43 309.10 297.88 292.04 303.89 307.48
+[1] "MCHP"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 67.87 69.00 61.10 60.20 64.22 67.52
+[1] "MDB"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 344.850 337.950 306.010 307.205 310.380 325.760
+[1] "MELI"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 2548.50 2345.00 2290.50 2020.00 2336.94 2142.05
+[1] "MGM"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 39.14 35.55 34.10 31.23 34.66 32.90
+[1] "MNDY"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 220.800 198.145 178.420 176.000 193.690 192.280
+[1] "MRVL"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 85.09 94.66 61.44 81.35 84.07 84.26
+[1] "MSTR"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 358.25 365.21 292.36 279.00 322.21 301.91
+[1] "MU"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 170.45 214.75 114.25 165.50 167.32 202.29
+[1] "NKE"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 76.05 76.97 68.03 64.88 69.73 68.36
+[1] "NVO"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 62.32 60.90 52.72 53.54 55.49 54.78
+[1] "OKTA"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 94.71 96.37 88.17 86.25 91.70 89.45
+[1] "ORLY"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 108.72 107.96 100.95  99.60 107.81 101.31
+[1] "PAYC"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 227.490 208.500 207.175 197.730 208.140 206.860
+[1] "PDD"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 135.37 136.84 118.77 122.92 132.17 130.71
+[1] "PEP"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 157.80 155.19 139.12 138.59 140.44 153.18
+[1] "PINS"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 38.570 34.250 31.965 30.270 32.170 33.750
+[1] "PLNT"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 105.590 104.395  97.850  91.580 103.800  96.530
+[1] "PLTR"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 185.75 188.20 148.04 170.77 182.42 181.51
+[1] "PTON"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 9.195 9.200 7.190 6.940 9.000 7.860
+[1] "PYPL"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 71.260 77.340 65.235 65.420 67.060 70.050
+[1] "QID"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 24.93 22.35 21.40 20.65 21.53 20.75
+[1] "QLD"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 138.59 142.82 119.47 131.64 137.20 141.53
+[1] "QS"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 14.168 19.070  7.400 12.080 12.320 15.520
+[1] "RBLX"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 142.00 141.95 119.16 120.56 138.52 133.16
+[1] "RDDT"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 282.950 218.319 213.150 189.020 229.990 205.710
+[1] "RGTI"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 34.40 58.15 14.47 28.65 29.79 40.00
+[1] "RH"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 257.00 212.36 191.57 171.22 203.16 185.70
+[1] "RIVN"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 16.17 15.06 12.57 12.61 14.68 13.20
+[1] "ROKU"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 103.160 107.250  92.412  91.095 100.130  97.490
+[1] "RTX"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 168.28 178.76 150.61 155.64 167.33 173.04
+[1] "RUN"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 18.32 22.44 14.95 17.93 17.29 20.44
+[1] "S"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 19.300 18.255 17.400 16.500 17.610 17.830
+[1] "SBUX"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 89.99 87.26 81.20 78.41 84.60 85.90
+[1] "SCHW"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 97.74 97.16 90.50 91.96 95.47 95.09
+[1] "SHOP"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 159.01 169.69 133.40 145.16 148.61 162.64
+[1] "SMCI"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 48.53 58.78 39.56 47.36 47.94 54.82
+[1] "SNAP"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 9.28 8.88 6.90 7.52 7.71 7.85
+[1] "SNOW"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 236.50 255.39 214.30 222.64 225.55 247.52
+[1] "T"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 29.79 28.16 27.88 25.35 28.24 26.05
+[1] "TEAM"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 184.00 169.32 157.58 144.32 159.70 168.71
+[1] "TLRY"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 1.86 2.32 1.03 1.48 1.73 1.48
+[1] "TMHC"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 72.50 68.55 65.04 60.01 66.01 62.60
+[1] "TOL"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 149.79 143.86 133.82 126.47 138.14 137.92
+[1] "TOST"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 44.470 39.053 35.850 34.570 36.510 38.550
+[1] "TSEM"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 72.41 77.41 56.54 70.90 72.30 74.39
+[1] "TSM"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 286.00 311.37 225.63 277.17 279.29 294.51
+[1] "TTD"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 54.300 56.390 43.100 48.135 49.010 53.920
+[1] "TTWO"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 261.47 264.79 229.33 250.95 258.36 260.28
+[1] "TXT"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 84.72 87.94 78.48 80.65 84.49 83.02
+[1] "U"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 46.94 40.72 37.26 34.04 40.04 36.29
+[1] "UBER"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 101.990 101.295  88.840  91.180  97.970  93.030
+[1] "ULTA"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 554.13 572.23 486.25 517.83 546.75 525.92
+[1] "UPST"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 72.850 54.685 50.100 46.455 50.800 52.360
+[1] "URBN"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 73.50 73.80 65.50 65.69 71.43 68.00
+[1] "VFC"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 15.65 15.59 13.84 13.02 14.43 15.28
+[1] "VST"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 219.82 217.10 178.43 185.57 195.92 186.52
+[1] "W"
+[1] "function in"
+[1] "Before TRPROb"
+[1] "after-bind"
+[1] "function after"
+[1] 91.77 90.52 72.90 73.61 89.33 80.91
+[1] "WBA"
+[1] "function in"
+Error in if (mat1[i, 1] > mat1[i - 1, 1]) { : 
+  missing value where TRUE/FALSE needed
+Calls: getAllIndValues -> getkeyReversalDn
+In addition: Warning message:
+WBA contains missing values. Some functions will not work if objects contain missing values in the middle of the series. Consider using na.omit(), na.approx(), na.fill(), etc to remove or replace them. 
+Execution halted
