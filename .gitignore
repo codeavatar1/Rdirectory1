@@ -9,3 +9,6 @@
 !**/*.r
 # Keep this gitignore tracked
 !.gitignore
+# Exclude download data folders entirely (just downloads, not source)
+data/
+datanoinds/
