@@ -1,5 +1,4 @@
 "Ticker"
-"AAL"
 "AAPL"
 "ADBE"
 "ADSK"

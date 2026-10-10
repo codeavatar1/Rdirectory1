@@ -1,0 +1,11 @@
+# Ignore everything
+*
+# Don't ignore directories so we can selectively unignore R files within them
+!*/
+# Unignore R files (both upper and lower case) at any depth
+!*.R
+!*.r
+!**/*.R
+!**/*.r
+# Keep this gitignore tracked
+!.gitignore

@@ -14,7 +14,7 @@ wd<-getwd()
 
 myenv <- e
 direcftfory <- myenv$workDir
-e$scriptDir <- paste(wd, "\\", sep = "")
+e$scriptDir <- paste(wd, "/", sep = "")
 source(paste(e$scriptDir,"envall.R" , sep =""), echo = FALSE)
 
 if (!exists("foo", mode = "function")) source(paste(e$scriptDir, 'myFUN.R', sep ="") ,echo = FALSE)
