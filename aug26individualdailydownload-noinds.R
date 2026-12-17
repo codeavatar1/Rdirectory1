@@ -20,7 +20,7 @@ outputDir <- paste(wd, "/datanoinds/", sep = "")
 dir.create(outputDir, recursive = TRUE, showWarnings = FALSE)
 
 
-symbolfile_candidates <- c("tickerrdaily.txt", "tickersdaily.txt", "dailytickers.txt", "dsilaytickers.txt")
+symbolfile_candidates <- c("tickerdaily.txt", "tickerrdaily.txt", "tickersdaily.txt", "dailytickers.txt", "dsilaytickers.txt")
 symbol_paths <- file.path(outputDir, symbolfile_candidates)
 existing_symbol_path <- symbol_paths[file.exists(symbol_paths)]
 
